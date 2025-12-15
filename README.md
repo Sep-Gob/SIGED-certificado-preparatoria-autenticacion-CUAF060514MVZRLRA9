@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-CUAF060514MVZRLRA9
+CUAF060514MVZRLRA9
